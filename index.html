@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo-icon-square.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>StockMarket AI | Análisis de Acciones</title>
+    <meta
+      name="description"
+      content="Dashboard profesional de análisis inteligente para acciones y criptomonedas. Calcula valor razonable con modelos DCF, Graham y múltiplos en tiempo real."
+    />
+    <meta
+      name="keywords"
+      content="finanzas, acciones, criptomonedas, valor razonable, dcf, formula de graham, analisis tecnico, analisis fundamental, bolsa de valores"
+    />
+    <meta name="author" content="StockMarket AI" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="StockMarket AI" />
+    <meta
+      property="og:description"
+      content="Análisis de Acciones con dashboard interactivo de valor razonable y mercados."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      #app-loader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background-color: #09090b;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        font-family: 'Outfit', sans-serif;
+        color: #ffffff;
+      }
+
+      .spinner {
+        width: 48px;
+        height: 48px;
+        border: 4px solid #18181b;
+        border-top-color: #10b981;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-bottom: 16px;
+      }
+
+      .loader-text {
+        font-size: 1.1rem;
+        font-weight: 500;
+        letter-spacing: 0.05em;
+        background: linear-gradient(135deg, #ffffff 0%, #a1a1aa 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app-loader">
+      <div class="spinner"></div>
+      <div class="loader-text">STOCKMARKET AI</div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      window.addEventListener('DOMContentLoaded', () => {
+        const loader = document.getElementById('app-loader');
+        if (loader) {
+          setTimeout(() => {
+            loader.style.opacity = '0';
+            loader.style.transition = 'opacity 0.4s ease-out';
+            setTimeout(() => loader.remove(), 400);
+          }, 500);
+        }
+      });
+    </script>
+  </body>
+</html>

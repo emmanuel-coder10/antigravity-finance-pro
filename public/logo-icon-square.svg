@@ -1,0 +1,24 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="160" rx="28" fill="#EAF8F5"/>
+  <path d="M80 24L125 39V77C125 101 109 121 80 136C51 121 35 101 35 77V39L80 24Z" stroke="url(#g1)" stroke-width="8" fill="none" stroke-linejoin="round"/>
+  <path d="M54 97L72 78L86 90L106 66" stroke="url(#g2)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M104 66H92" stroke="url(#g2)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M104 66V78" stroke="url(#g2)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M60 114V90" stroke="url(#g3)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M76 114V82" stroke="url(#g3)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M92 114V73" stroke="url(#g3)" stroke-width="8" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="g1" x1="35" y1="24" x2="125" y2="136" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2FD6C6"/>
+      <stop offset="1" stop-color="#0AA05E"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="54" y1="66" x2="106" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1EC9B5"/>
+      <stop offset="1" stop-color="#0CA566"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="60" y1="72" x2="95" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#31D1C2"/>
+      <stop offset="1" stop-color="#0BA763"/>
+    </linearGradient>
+  </defs>
+</svg>

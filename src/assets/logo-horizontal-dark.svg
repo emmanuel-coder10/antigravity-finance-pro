@@ -1,0 +1,28 @@
+<svg width="760" height="170" viewBox="0 0 760 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="170" rx="18" fill="none"/>
+  <g transform="translate(18,12)">
+    <path d="M72 12L124 29V73C124 100 105 123 72 140C39 123 20 100 20 73V29L72 12Z" stroke="url(#dg1)" stroke-width="8" fill="none" stroke-linejoin="round"/>
+    <path d="M42 95L61 76L74 88L98 61" stroke="url(#dg2)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M98 61H85" stroke="url(#dg2)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M98 61V74" stroke="url(#dg2)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M48 118V90" stroke="url(#dg3)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M64 118V82" stroke="url(#dg3)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M80 118V72" stroke="url(#dg3)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="172" y="86" font-family="Outfit, Plus Jakarta Sans, Arial, sans-serif" font-size="70" font-weight="800" fill="#F5F8FF">StockMarket AI</text>
+  <text x="172" y="136" font-family="Outfit, Plus Jakarta Sans, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="6" fill="#0ED08D">Análisis de Acciones</text>
+  <defs>
+    <linearGradient id="dg1" x1="20" y1="12" x2="124" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2FD6C6"/>
+      <stop offset="1" stop-color="#0AA05E"/>
+    </linearGradient>
+    <linearGradient id="dg2" x1="42" y1="61" x2="98" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1EC9B5"/>
+      <stop offset="1" stop-color="#0CA566"/>
+    </linearGradient>
+    <linearGradient id="dg3" x1="48" y1="72" x2="82" y2="118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#31D1C2"/>
+      <stop offset="1" stop-color="#0BA763"/>
+    </linearGradient>
+  </defs>
+</svg>
